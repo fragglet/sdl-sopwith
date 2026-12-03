@@ -12,6 +12,10 @@ On Debian-based systems run
      sudo apt update
      sudo apt install sopwith 
 
+On openSUSE Tumbleweed run
+
+     sudo zypper install sopwith
+
 
 Acquiring source code
 =====================
@@ -44,6 +48,10 @@ On Debian (and related Linux distributions) it is possible to build sopwith usin
 the following commands
 
     sudo apt install libsdl2-dev dh-autoreconf autogen build-essential
+
+On openSUSE it is possible to build sopwith using the following commands
+
+    sudo zypper install SDL2-devel autoconf automake autogen gcc make
 
 Then, in the sopwith top-level source code directory (sdl-sopwith) run
 
