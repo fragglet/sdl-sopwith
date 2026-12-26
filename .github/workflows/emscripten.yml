@@ -63,7 +63,7 @@ jobs:
             ;;
         esac | tee "$GITHUB_OUTPUT"
     - name: Deploy
-      if: ${{steps.deploy_folder.outputs.DEPLOY_FOLDER != ''}}
+      if: ${{steps.deploy_folder.outputs.DEPLOY_FOLDER != '' && github.event_name != 'pull_request'}}
       uses: JamesIves/github-pages-deploy-action@v4
       with:
         folder: "pkg/emscripten/page"
