@@ -133,14 +133,14 @@ jobs:
 
     - name: Upload source package
       if: ${{ matrix.config.src_package }}
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       with:
         path: "srcdist"
         name: sdl-sopwith-src-${{steps.version.outputs.VERSION}}
 
     - name: Upload build (Windows)
       if: runner.os == 'Windows'
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       with:
         path: "pkg/win32/staging"
         name: sdl-sopwith-${{steps.version.outputs.SUFFIXED_VERSION}}
@@ -167,7 +167,7 @@ jobs:
            echo) >> $GITHUB_STEP_SUMMARY
           false
         fi
-    - uses: actions/upload-artifact@v6
+    - uses: actions/upload-artifact@v7
       if: '!cancelled()'
       with:
         if-no-files-found: ignore
