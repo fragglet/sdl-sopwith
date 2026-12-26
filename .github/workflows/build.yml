@@ -80,7 +80,7 @@ jobs:
         sudo apt update
         sudo apt -q install libsdl2-dev ${{ matrix.config.compiler }}
 
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
 
     - name: Find Git version
       id: version
@@ -153,7 +153,7 @@ jobs:
       run: |
         sudo apt update
         sudo apt -q install clang-format
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - name: Check formatting
       if: '!cancelled()'
       run: |
